@@ -75,7 +75,7 @@ class App extends React.Component {
                 WebkitBackgroundClip: 'text',
                 color: 'transparent'
               }}>
-                🕸️ Author: Suraj Dalvi 🕸️
+                🕸️ Author: Sourabh Joshi 🕸️
               </h6>
 
             </Col>
